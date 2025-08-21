@@ -1,0 +1,17 @@
+ a{
+            text-decoration: none;
+            background-color: pink;
+ }
+
+ Table{
+            background-color: rgba(200,200,150,1);
+            text-align: center;
+        }
+ h4{
+     text-align: center;
+     color: red;
+     background-color: orange;
+ }
+ body{
+     background-color: yellow;
+ }
